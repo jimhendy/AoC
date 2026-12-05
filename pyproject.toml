@@ -27,7 +27,7 @@ dependencies = [
 
 [tool.ruff]
 target-version = "py312"
-exclude = ["20??", "tests"]
+exclude = ["20??", "tests", "aos"]
 
 [tool.ruff.lint]
 select = ["ALL"]
@@ -56,6 +56,9 @@ ignore = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
+"to_aos.py" = [
+    "T201", # print is the CLI's output
+]
 "optcode.py" = [
     "N803", # Argument should be lowercase
     "ARG002" # Unused method argument
