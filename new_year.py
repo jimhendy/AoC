@@ -1,4 +1,4 @@
-import datetime
+import datetime as dt
 import pathlib
 
 
@@ -26,7 +26,7 @@ if __name__ == "__main__":
         "--year",
         type=int,
         help="Year to create folder structure for",
-        default=datetime.datetime.now(tz=datetime.UTC).year,
+        default=dt.datetime.now(tz=dt.UTC).year,
     )
     args = parser.parse_args()
 

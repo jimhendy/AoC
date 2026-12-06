@@ -55,7 +55,7 @@ def a_star(
         n_tests += 1
         debug = (
             f"Test {n_tests}, n_options {len(possible_states)}"
-            f", best_option: {tag_func(best_option)}",
+            f", best_option: {tag_func(best_option)}"
         )
         logger.debug(debug)
         if best_option.is_complete():

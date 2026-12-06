@@ -1,9 +1,4 @@
-from typing import TypeVar
-
-T = TypeVar("T")
-
-
-def parse_list_of_lists(inputs: list[list[T]]) -> dict[complex, T]:
+def parse_list_of_lists[T](inputs: list[list[T]]) -> dict[complex, T]:
     """
     Parse a list of lists into a dictionary with complex keys.
 

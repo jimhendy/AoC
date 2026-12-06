@@ -35,7 +35,7 @@ def decimal_to_binary(d: int) -> list[str]:
     :param d: Input decimal number.
     :return: List of binary ``str`` characters ('0' or '1')
     """
-    return list(f"{int(bin(d)[2:]):04d}")
+    return list(f"{d:04b}")
 
 
 def hex_to_binary(h: str) -> int:

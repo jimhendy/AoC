@@ -485,7 +485,7 @@ def build(solver: Path) -> str:
 
 def check(script: Path, year: int, day: int, part: str) -> bool:
     """Run the script as the sandbox would and compare with the known answer."""
-    import aocd
+    import aocd  # noqa: PLC0415 only needed when checking answers
 
     puzzle = aocd.models.Puzzle(year=year, day=day)
     try:
